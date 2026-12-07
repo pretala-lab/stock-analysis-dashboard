@@ -1,8 +1,361 @@
 // 自動生成 by fetch_stocks.py
-// 最後更新: 2026-11-30 06:30:16
-// 共 37 週歷史資料 — 請勿手動編輯
+// 最後更新: 2026-12-07 06:31:03
+// 共 38 週歷史資料 — 請勿手動編輯
 
 const STOCK_DATA = [
+  {
+    "date": "2026-12-07",
+    "valueStocks": [
+      {
+        "ticker": "CMCSA",
+        "name": "康卡斯特",
+        "pe_ratio": 7.74,
+        "current_price": 24.45,
+        "low_52w": 20.48,
+        "distance_from_low": 19.4,
+        "market_cap": 86.8,
+        "daily_volume": 28.4,
+        "sector": "電信",
+        "dividend_yield": 5.4,
+        "risk_level": "中",
+        "recommendation": ""
+      },
+      {
+        "ticker": "CHTR",
+        "name": "Charter Communications",
+        "pe_ratio": 13.79,
+        "current_price": 150.29,
+        "low_52w": 101.11,
+        "distance_from_low": 48.6,
+        "market_cap": 26.9,
+        "daily_volume": 3.5,
+        "sector": "電信",
+        "dividend_yield": 0.0,
+        "risk_level": "中高",
+        "recommendation": ""
+      },
+      {
+        "ticker": "APA",
+        "name": "APA公司",
+        "pe_ratio": 7.38,
+        "current_price": 45.36,
+        "low_52w": 23.25,
+        "distance_from_low": 95.1,
+        "market_cap": 15.2,
+        "daily_volume": 4.8,
+        "sector": "能源",
+        "dividend_yield": 2.2,
+        "risk_level": "高",
+        "recommendation": ""
+      },
+      {
+        "ticker": "ALL",
+        "name": "Allstate公司",
+        "pe_ratio": 6.06,
+        "current_price": 267.39,
+        "low_52w": 191.13,
+        "distance_from_low": 39.9,
+        "market_cap": 66.2,
+        "daily_volume": 1.6,
+        "sector": "保險",
+        "dividend_yield": 1.62,
+        "risk_level": "中",
+        "recommendation": ""
+      },
+      {
+        "ticker": "EIX",
+        "name": "Edison International",
+        "pe_ratio": 6.84,
+        "current_price": 64.37,
+        "low_52w": 51.1,
+        "distance_from_low": 26.0,
+        "market_cap": 24.8,
+        "daily_volume": 3.2,
+        "sector": "公用事業",
+        "dividend_yield": 5.45,
+        "risk_level": "中",
+        "recommendation": ""
+      },
+      {
+        "ticker": "VZ",
+        "name": "Verizon",
+        "pe_ratio": 12.3,
+        "current_price": 48.45,
+        "low_52w": 38.68,
+        "distance_from_low": 25.3,
+        "market_cap": 200.8,
+        "daily_volume": 19.8,
+        "sector": "電信",
+        "dividend_yield": 5.84,
+        "risk_level": "低",
+        "recommendation": "優先推薦"
+      },
+      {
+        "ticker": "COP",
+        "name": "ConocoPhillips",
+        "pe_ratio": 14.47,
+        "current_price": 137.33,
+        "low_52w": 90.75,
+        "distance_from_low": 51.3,
+        "market_cap": 162.4,
+        "daily_volume": 6.2,
+        "sector": "能源",
+        "dividend_yield": 2.71,
+        "risk_level": "中低",
+        "recommendation": "推薦買入"
+      },
+      {
+        "ticker": "XOM",
+        "name": "埃克森美孚",
+        "pe_ratio": 16.7,
+        "current_price": 162.3,
+        "low_52w": 114.61,
+        "distance_from_low": 41.6,
+        "market_cap": 662.1,
+        "daily_volume": 14.7,
+        "sector": "能源",
+        "dividend_yield": 2.64,
+        "risk_level": "中低",
+        "recommendation": ""
+      },
+      {
+        "ticker": "PFE",
+        "name": "Pfizer",
+        "pe_ratio": 41.23,
+        "current_price": 28.86,
+        "low_52w": 23.62,
+        "distance_from_low": 22.2,
+        "market_cap": 164.5,
+        "daily_volume": 28.6,
+        "sector": "醫療",
+        "dividend_yield": 5.96,
+        "risk_level": "中低",
+        "recommendation": ""
+      },
+      {
+        "ticker": "MRK",
+        "name": "Merck",
+        "pe_ratio": 144.56,
+        "current_price": 144.56,
+        "low_52w": 96.06,
+        "distance_from_low": 50.5,
+        "market_cap": 356.4,
+        "daily_volume": 12.9,
+        "sector": "醫療",
+        "dividend_yield": 2.44,
+        "risk_level": "低",
+        "recommendation": "優先推薦"
+      }
+    ],
+    "momentumStocks": [
+      {
+        "ticker": "CSCO",
+        "name": "Cisco",
+        "five_day_return": 12.8,
+        "rsi_14": 69.6,
+        "roc_14": 14.5,
+        "roc_21": 5.6,
+        "status": "中性",
+        "outlook": "樂觀",
+        "trend": "高於所有均線"
+      },
+      {
+        "ticker": "AMD",
+        "name": "AMD",
+        "five_day_return": 6.3,
+        "rsi_14": 39.0,
+        "roc_14": -15.5,
+        "roc_21": -7.7,
+        "status": "偏弱",
+        "outlook": "觀望",
+        "trend": "高於200MA"
+      },
+      {
+        "ticker": "AMGN",
+        "name": "Amgen",
+        "five_day_return": 2.4,
+        "rsi_14": 60.0,
+        "roc_14": 4.8,
+        "roc_21": 2.0,
+        "status": "中性",
+        "outlook": "樂觀",
+        "trend": "高於所有均線"
+      },
+      {
+        "ticker": "LLY",
+        "name": "禮來",
+        "five_day_return": 2.3,
+        "rsi_14": 46.5,
+        "roc_14": -1.3,
+        "roc_21": 0.6,
+        "status": "偏弱",
+        "outlook": "觀望",
+        "trend": "高於所有均線"
+      },
+      {
+        "ticker": "MRK",
+        "name": "Merck",
+        "five_day_return": 2.3,
+        "rsi_14": 44.9,
+        "roc_14": -2.2,
+        "roc_21": -3.9,
+        "status": "偏弱",
+        "outlook": "觀望",
+        "trend": "高於所有均線"
+      },
+      {
+        "ticker": "DHR",
+        "name": "Danaher",
+        "five_day_return": 1.6,
+        "rsi_14": 49.5,
+        "roc_14": -0.2,
+        "roc_21": -1.0,
+        "status": "偏弱",
+        "outlook": "觀望",
+        "trend": "高於所有均線"
+      },
+      {
+        "ticker": "COP",
+        "name": "ConocoPhillips",
+        "five_day_return": 0.4,
+        "rsi_14": 41.8,
+        "roc_14": -2.8,
+        "roc_21": 0.9,
+        "status": "偏弱",
+        "outlook": "觀望",
+        "trend": "高於200MA"
+      },
+      {
+        "ticker": "ABBV",
+        "name": "AbbVie",
+        "five_day_return": -0.8,
+        "rsi_14": 44.5,
+        "roc_14": -1.9,
+        "roc_21": -1.8,
+        "status": "偏弱",
+        "outlook": "觀望",
+        "trend": "高於50/200MA"
+      },
+      {
+        "ticker": "GILD",
+        "name": "吉利德科學",
+        "five_day_return": -1.2,
+        "rsi_14": 61.8,
+        "roc_14": 4.1,
+        "roc_21": 0.3,
+        "status": "中性",
+        "outlook": "觀望",
+        "trend": "高於所有均線"
+      },
+      {
+        "ticker": "NKE",
+        "name": "Nike",
+        "five_day_return": -5.8,
+        "rsi_14": 40.2,
+        "roc_14": -7.5,
+        "roc_21": -13.2,
+        "status": "偏弱",
+        "outlook": "觀望",
+        "trend": "低於主要均線"
+      }
+    ],
+    "marketContext": {
+      "indices": {
+        "SP500": {
+          "symbol": "^GSPC",
+          "name": "S&P 500",
+          "price": 7297.07,
+          "weekly_change": -0.01
+        },
+        "NASDAQ": {
+          "symbol": "^IXIC",
+          "name": "那斯達克",
+          "price": 24186.78,
+          "weekly_change": 0.24
+        },
+        "DJI": {
+          "symbol": "^DJI",
+          "name": "道瓊工業",
+          "price": 50760.79,
+          "weekly_change": -0.03
+        },
+        "VIX": {
+          "symbol": "^VIX",
+          "name": "恐慌指數 VIX",
+          "price": 21.67,
+          "weekly_change": -8.99
+        },
+        "TNX": {
+          "symbol": "^TNX",
+          "name": "10年期公債殖利率",
+          "price": 5.02,
+          "weekly_change": 1.74
+        }
+      },
+      "sectors": [
+        {
+          "etf": "XLI",
+          "name": "工業",
+          "price": 170.65,
+          "weekly_change": 3.07
+        },
+        {
+          "etf": "XLE",
+          "name": "能源",
+          "price": 62.91,
+          "weekly_change": 2.01
+        },
+        {
+          "etf": "XLU",
+          "name": "公用事業",
+          "price": 44.41,
+          "weekly_change": 1.55
+        },
+        {
+          "etf": "XLB",
+          "name": "原材料",
+          "price": 52.59,
+          "weekly_change": 0.84
+        },
+        {
+          "etf": "XLV",
+          "name": "醫療保健",
+          "price": 185.38,
+          "weekly_change": 0.64
+        },
+        {
+          "etf": "XLC",
+          "name": "通訊服務",
+          "price": 108.03,
+          "weekly_change": 0.51
+        },
+        {
+          "etf": "XLK",
+          "name": "科技",
+          "price": 160.81,
+          "weekly_change": 0.41
+        },
+        {
+          "etf": "XLY",
+          "name": "非必需消費品",
+          "price": 119.95,
+          "weekly_change": -0.02
+        },
+        {
+          "etf": "XLP",
+          "name": "必需消費品",
+          "price": 92.62,
+          "weekly_change": -0.06
+        },
+        {
+          "etf": "XLF",
+          "name": "金融",
+          "price": 56.45,
+          "weekly_change": -1.24
+        }
+      ]
+    }
+  },
   {
     "date": "2026-11-30",
     "valueStocks": [
